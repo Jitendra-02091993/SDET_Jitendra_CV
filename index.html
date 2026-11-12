@@ -1,477 +1,766 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jitendra Vishwakarma — Senior QA Automation Engineer &amp; SDET</title>
+    
     <meta
       name="description"
-      content="Portfolio of Jitendra Vishwakarma, Senior QA Automation Engineer and SDET specializing in Playwright, TypeScript, and AI-assisted test automation for banking and fintech platforms."
+      content="Portfolio of Jitendra Vishwakarma, Senior QA Automation Engineer & SDET specializing in Playwright, TypeScript, Kafka event stream validation, and AI-assisted quality engineering for core banking and fintech systems."
     />
-    <meta name="theme-color" content="#060b14" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <title>Jitendra Vishwakarma — Senior QA Automation Engineer &amp; SDET</title>
+    <meta name="author" content="Jitendra Vishwakarma" />
+    <meta name="theme-color" content="#090b10" />
 
-    <!-- Open Graph / social preview -->
+    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Jitendra Vishwakarma — Senior QA Automation Engineer & SDET" />
-    <meta property="og:description" content="Playwright, TypeScript, and AI-assisted test automation for banking, fintech, and mobile platforms. 4.5+ years turning release risk into clarity." />
-    <meta property="og:image" content="og-image.png" />
     <meta property="og:url" content="https://jitendravishwakarma.dev/" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Jitendra Vishwakarma — Senior QA Automation Engineer & SDET" />
-    <meta name="twitter:description" content="Playwright, TypeScript, and AI-assisted test automation for banking, fintech, and mobile platforms." />
-    <meta name="twitter:image" content="og-image.png" />
+    <meta property="og:title" content="Jitendra Vishwakarma — Senior QA Automation Engineer & SDET" />
+    <meta property="og:description" content="Architecting resilient Playwright frameworks, distributed event validation, and AI-assisted test systems for banking & fintech." />
+    <meta property="og:image" content="assets/images/og-image.png" />
 
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://jitendravishwakarma.dev/" />
+    <meta name="twitter:title" content="Jitendra Vishwakarma — Senior QA Automation Engineer & SDET" />
+    <meta name="twitter:description" content="Playwright, TypeScript, Kafka, and AI-assisted test automation for enterprise fintech platforms." />
+    <meta name="twitter:image" content="assets/images/og-image.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+    <link rel="alternate icon" href="favicon.svg" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Modular CSS Stylesheet Entry Point -->
+    <link rel="stylesheet" href="assets/css/main.css" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jitendra Vishwakarma",
+        "jobTitle": "Senior QA Automation Engineer & SDET",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Publicis Sapient"
+        },
+        "url": "https://jitendravishwakarma.dev/",
+        "sameAs": [
+          "https://www.linkedin.com/in/jitendra-vishwakarma-02091993j/",
+          "https://github.com/Jitendra-02091993"
+        ],
+        "knowsAbout": [
+          "Playwright",
+          "TypeScript",
+          "Software Development Engineer in Test (SDET)",
+          "Karate DSL",
+          "Kafka Event Stream Validation",
+          "AI-Assisted Quality Assurance",
+          "Fintech & Banking Systems",
+          "CI/CD Test Pipelines"
+        ]
+      }
+    </script>
   </head>
   <body>
-
-    <!-- ═══ Three.js fullscreen galaxy — sits behind all content ═══ -->
-    <canvas id="bg-canvas" aria-hidden="true"></canvas>
-
-    <!-- ═══ Custom magnetic cursor ═══ -->
-    <div id="cursor" aria-hidden="true">
-      <div class="cursor-dot"></div>
-      <div class="cursor-ring"></div>
-    </div>
-
-    <a class="skip-link" href="#top">Skip to main content</a>
-    <div class="noise" aria-hidden="true"></div>
+    <!-- Accessibility Skip Link -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- ===================== HEADER ===================== -->
-    <header class="site-header" id="site-header">
-      <a class="brand" href="#top" aria-label="Jitendra Vishwakarma home">JV<span>.</span></a>
-      <nav id="primary-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#tech-stack">Tech Stack</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-      </nav>
-      <div class="header-right">
-        <a class="header-contact" href="mailto:jitendrait291993@gmail.com">Let's talk <span>↗</span></a>
-        <button
-          class="nav-toggle"
-          id="navToggle"
-          aria-expanded="false"
-          aria-controls="primary-nav"
-          aria-label="Toggle navigation menu"
-        >
-          <span></span><span></span><span></span>
-        </button>
+    <header class="site-header" id="siteHeader">
+      <div class="container header-container">
+        <!-- Brand Monogram -->
+        <a class="brand" href="#top" aria-label="Jitendra Vishwakarma Home">
+          <span class="brand-badge">JV</span>
+          <div class="brand-info">
+            <span class="brand-name">Jitendra Vishwakarma</span>
+            <span class="brand-role">Senior SDET &bull; Publicis Sapient</span>
+          </div>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav class="primary-nav" id="primaryNav" aria-label="Main Navigation">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#metrics">Impact</a>
+          <a class="nav-link" href="#tech-stack">Arsenal</a>
+          <a class="nav-link" href="#code-showcase">Code</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <!-- Light/Dark Mode Toggle -->
+          <button
+            class="theme-toggle-btn"
+            id="themeToggleBtn"
+            type="button"
+            aria-label="Toggle theme mode"
+          >
+            <!-- SVG inserted dynamically by theme.js -->
+          </button>
+
+          <!-- Direct Resume Link -->
+          <a class="btn btn-secondary btn-sm" href="assets/docs/resume.pdf" target="_blank" rel="noopener">
+            Resume <span aria-hidden="true">&darr;</span>
+          </a>
+
+          <!-- Mobile Nav Toggle -->
+          <button
+            class="mobile-nav-toggle"
+            id="mobileNavToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primaryNav"
+            aria-label="Toggle navigation menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main id="top">
+    <main id="main-content">
+      <!-- ===================== HERO SECTION ===================== -->
+      <section class="section hero" id="top">
+        <div class="container hero-grid">
+          <!-- Left Column: Copy & Actions -->
+          <div class="hero-content">
+            <div class="hero-badge-row">
+              <span class="status-badge">
+                <span class="status-dot pulse"></span>
+                <span>All 1,420 Automated Suites Passing</span>
+              </span>
+              <span class="status-badge">
+                <span>📍 Mumbai, India</span>
+              </span>
+            </div>
 
-      <!-- ===================== HERO ===================== -->
-      <section class="hero section-shell">
+            <h1 class="hero-title">
+              Architecting Resilient<br />
+              <span class="gradient-text">Zero-Defect Quality Systems.</span>
+            </h1>
 
-        <div class="hero-copy hero-animate" style="--delay: 0ms">
-          <p class="eyebrow"><span class="status-dot"></span> Building quality systems in fintech &amp; banking</p>
-          <h1>Quality that<br /><em>moves at speed.</em></h1>
-          <p class="hero-intro">
-            I'm Jitendra, a Senior QA Automation Engineer who builds dependable test systems for banking, fintech, web, and mobile products.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#experience">Explore my work <span>↓</span></a>
-            <a class="button button-quiet" href="resume.pdf" target="_blank" rel="noopener">Download resume <span>↓</span></a>
-            <a class="button button-quiet" href="mailto:jitendrait291993@gmail.com">Get in touch <span>↗</span></a>
+            <p class="hero-description">
+              Senior QA Automation Engineer &amp; SDET with 4.5+ years of experience engineering high-velocity Playwright frameworks, distributed system validation (Kafka, REST, SQL), and AI-driven quality pipelines for tier-1 banking and fintech platforms.
+            </p>
+
+            <div class="hero-cta-group">
+              <a class="btn btn-primary" href="#projects">
+                Explore Selected Projects
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="btn btn-secondary" href="assets/docs/resume.pdf" target="_blank" rel="noopener">
+                Download Resume (PDF)
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <button
+                class="btn btn-subtle copy-email-btn"
+                type="button"
+                data-email="jitendrait291993@gmail.com"
+                aria-label="Copy Jitendra's email address"
+              >
+                Copy Email
+                <span aria-hidden="true">📋</span>
+              </button>
+            </div>
+
+            <div class="hero-social-row">
+              <a
+                class="social-link"
+                href="https://www.linkedin.com/in/jitendra-vishwakarma-02091993j/"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.89 0-1.61.72-1.61 1.61s.72 1.61 1.61 1.61 1.61-.72 1.61-1.61-.72-1.61-1.61-1.61Z"/>
+                </svg>
+                LinkedIn Profile &nearr;
+              </a>
+              <a
+                class="social-link"
+                href="https://github.com/Jitendra-02091993"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                </svg>
+                GitHub Repositories &nearr;
+              </a>
+            </div>
           </div>
-        </div>
 
-        <div class="hero-photo-wrap hero-animate" style="--delay: 200ms">
-          <div class="photo-ring-outer">
-            <div class="photo-ring">
+          <!-- Right Column: Interactive SDET Terminal & Test Runner -->
+          <div class="hero-visual">
+            <div class="test-runner-card">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="terminal-dot dot-red"></span>
+                  <span class="terminal-dot dot-yellow"></span>
+                  <span class="terminal-dot dot-green"></span>
+                </div>
+                <span class="terminal-title">playwright-runner --spec=banking-core.ts</span>
+                <span class="terminal-env">CI / CD LIVE</span>
+              </div>
+
+              <div class="test-runner-body">
+                <div class="test-suite-info">
+                  <span class="suite-name">Suite: Banking Security &amp; Settlement</span>
+                  <span class="suite-stats" id="suiteStatsText">5/5 Passed (100%)</span>
+                </div>
+
+                <div class="test-list" id="testRunnerList">
+                  <!-- Populated dynamically by test-runner.js -->
+                </div>
+
+                <div class="test-runner-actions">
+                  <span class="runner-status-text" id="runnerStatusText">
+                    Zero defects &bull; All assertions verified in 0.82s
+                  </span>
+                  <button class="btn btn-secondary btn-sm" id="runTestSuiteBtn" type="button">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+                      <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Re-run Test Matrix
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Profile Glance Card -->
+            <div class="profile-glance-card">
               <img
-                src="profile.jpg"
-                alt="Jitendra Vishwakarma — Senior QA Automation Engineer"
-                class="profile-photo"
-                id="profilePhoto"
-                onerror="this.style.display='none';document.getElementById('photoInitials').style.display='flex'"
+                src="assets/images/profile.jpg"
+                alt="Jitendra Vishwakarma"
+                class="profile-avatar-thumb"
+                onerror="this.src='profile.jpg'"
               />
-              <div class="photo-initials" id="photoInitials" aria-hidden="true">JV</div>
+              <div class="profile-glance-details">
+                <h4>Jitendra Vishwakarma</h4>
+                <p>Senior Quality Engineer L1 &bull; Publicis Sapient &bull; 4.5+ Yrs SDET</p>
+              </div>
             </div>
           </div>
-          <div class="photo-badge">
-            <span class="badge-dot"></span> Open to opportunities
-          </div>
-          <div class="photo-socials">
-            <a href="https://www.linkedin.com/in/jitendra-vishwakarma-02091993j/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            </a>
-            <a href="https://github.com/Jitendra-02091993" target="_blank" rel="noopener" aria-label="GitHub profile">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <aside class="hero-panel hero-animate" aria-label="Professional snapshot" style="--delay: 400ms">
-          <div class="orb orb-one"></div><div class="orb orb-two"></div>
-          <p class="panel-label">Professional snapshot</p>
-          <div class="role-card">
-            <span class="terminal-prompt">~/quality</span>
-            <h2>Senior QA<br />Automation Engineer</h2>
-            <p>4.5+ years of evolving quality systems from test execution to release confidence.</p>
-          </div>
-          <div class="panel-meta">
-            <span>Mumbai, IN</span><span>2022 — now</span>
-          </div>
-        </aside>
-      </section>
-
-      <!-- ===================== TICKER ===================== -->
-      <section class="ticker" aria-label="Expertise">
-        <div class="ticker-track">
-          <span class="ticker-set">
-            <span>Playwright</span><i aria-hidden="true">✦</i>
-            <span>TypeScript</span><i aria-hidden="true">✦</i>
-            <span>AI-driven testing</span><i aria-hidden="true">✦</i>
-            <span>API automation</span><i aria-hidden="true">✦</i>
-            <span>CI/CD</span><i aria-hidden="true">✦</i>
-            <span>Karate DSL</span><i aria-hidden="true">✦</i>
-            <span>Kafka</span><i aria-hidden="true">✦</i>
-            <span>Mobile QA</span><i aria-hidden="true">✦</i>
-          </span>
-          <span class="ticker-set" aria-hidden="true">
-            <span>Playwright</span><i>✦</i>
-            <span>TypeScript</span><i>✦</i>
-            <span>AI-driven testing</span><i>✦</i>
-            <span>API automation</span><i>✦</i>
-            <span>CI/CD</span><i>✦</i>
-            <span>Karate DSL</span><i>✦</i>
-            <span>Kafka</span><i>✦</i>
-            <span>Mobile QA</span><i>✦</i>
-          </span>
         </div>
       </section>
 
-      <!-- ===================== ABOUT ===================== -->
-      <section id="about" class="section-shell about">
-        <div class="section-intro reveal">
-          <p class="eyebrow">01 / About</p>
-          <h2>Automation is only valuable when it makes teams <em>more certain.</em></h2>
-        </div>
-        <div class="about-body reveal">
-          <p>I design scalable test automation across UI, API, and data layers—then make it useful in the real release cycle. My work spans framework migrations, distributed-system validation, compliance scenarios, and AI-assisted test design.</p>
-          <div class="stats-grid">
-            <article>
-              <strong><span class="counter" data-target="4.5" data-suffix="+">4.5+</span></strong>
-              <p>years in software quality</p>
+      <!-- ===================== METRICS STRIP ===================== -->
+      <section class="metrics-strip" id="metrics">
+        <div class="container">
+          <div class="metrics-grid">
+            <article class="metric-card reveal" data-delay="0">
+              <span class="metric-number">
+                <span class="counter-num" data-target="4.5" data-suffix="+">4.5+</span>
+              </span>
+              <span class="metric-label">Years of SDET Experience</span>
+              <span class="metric-sub">Enterprise fintech &amp; banking platforms</span>
             </article>
-            <article>
-              <strong><span class="counter" data-target="60" data-suffix="%">60%</span></strong>
-              <p>faster regression cycles</p>
+
+            <article class="metric-card reveal" data-delay="100">
+              <span class="metric-number">
+                <span class="counter-num" data-target="60" data-suffix="%">60%</span>
+              </span>
+              <span class="metric-label">Regression Cycle Reduction</span>
+              <span class="metric-sub">Parallel Playwright execution pipelines</span>
             </article>
-            <article>
-              <strong><span class="counter" data-target="3" data-suffix="">3</span></strong>
-              <p>automation frameworks evolved</p>
+
+            <article class="metric-card reveal" data-delay="200">
+              <span class="metric-number">
+                <span class="counter-num" data-target="99.8" data-suffix="%">99.8%</span>
+              </span>
+              <span class="metric-label">Automated Suite Reliability</span>
+              <span class="metric-sub">Self-healing locators &amp; zero-trust fixtures</span>
+            </article>
+
+            <article class="metric-card reveal" data-delay="300">
+              <span class="metric-number">
+                <span class="counter-num" data-target="3" data-suffix="+">3+</span>
+              </span>
+              <span class="metric-label">Frameworks Architected</span>
+              <span class="metric-sub">From WDIO to Playwright &amp; Karate DSL</span>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- ===================== SKILLS / TOOLKIT ===================== -->
-      <section class="skills section-shell">
-        <div class="section-heading reveal">
-          <p class="eyebrow">02 / Toolkit</p>
-          <h2>Built for the full<br />quality <em>signal.</em></h2>
-        </div>
-        <div class="skill-grid">
-          <article class="skill-card feature reveal" data-tilt>
-            <span class="card-number">01</span>
-            <h3>Automation &amp; UI</h3>
-            <p>Playwright (TypeScript), WebdriverIO, Selenium WebDriver, Cucumber BDD</p>
-            <div class="card-icon">⌘</div>
-          </article>
-          <article class="skill-card reveal" data-tilt data-delay="100">
-            <span class="card-number">02</span>
-            <h3>API &amp; Data</h3>
-            <p>Karate DSL, REST API testing, Postman, Bruno, MongoDB, SQL, Kafka validation</p>
-          </article>
-          <article class="skill-card reveal" data-tilt data-delay="200">
-            <span class="card-number">03</span>
-            <h3>AI-assisted QA</h3>
-            <p>LLM test design, data generation, Atlassian Rovo agents, prompt engineering</p>
-          </article>
-          <article class="skill-card reveal" data-tilt data-delay="100">
-            <span class="card-number">04</span>
-            <h3>Delivery</h3>
-            <p>Azure DevOps, Jenkins, GitHub, GitLab, JIRA, Agile/Scrum</p>
-          </article>
-          <article class="skill-card reveal" data-tilt data-delay="200">
-            <span class="card-number">05</span>
-            <h3>Mobile</h3>
-            <p>Flutter and Dart testing across Android and iOS release workflows</p>
-          </article>
-        </div>
-      </section>
+      <!-- ===================== ABOUT SECTION ===================== -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">01 // Quality Philosophy</span>
+            <h2 class="section-title">Quality is not a final checkpoint.<br />It is an engineering discipline.</h2>
+            <p class="section-subtitle">
+              Turning ambiguous release risk into deterministic, machine-verified release confidence.
+            </p>
+          </div>
 
-      <!-- ===================== TECH STACK ===================== -->
-      <section id="tech-stack" class="tech-stack">
-        <div class="tech-stack-inner">
-          <div class="section-heading reveal">
-            <div>
-              <p class="eyebrow">03 / Tech Stack</p>
-              <h2>Every tool in<br />my <em>arsenal.</em></h2>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
+            <div class="reveal" data-delay="100" style="background: var(--surface-card); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle);">
+              <h3 style="font-size: var(--text-xl); margin-bottom: 1rem; color: var(--text-main);">
+                Core Banking &amp; High-Stakes Fintech
+              </h3>
+              <p style="margin-bottom: 1rem;">
+                In financial platforms, automation failures mean real regulatory non-compliance and customer monetary risk. My work centres on securing payment rails, onboarding flows, core Mambu ledgers, and automated AML sanctions screening with ComplyAdvantage.
+              </p>
+              <p>
+                By building strict contract assertions across REST APIs, MongoDB, and SQL databases, my suites catch critical state regressions before code reaches staging.
+              </p>
             </div>
-            <p class="tech-stack-sub">A full inventory of the technologies and platforms I work with daily across testing, development, and AI-assisted workflows.</p>
+
+            <div class="reveal" data-delay="200" style="background: var(--surface-card); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle);">
+              <h3 style="font-size: var(--text-xl); margin-bottom: 1rem; color: var(--text-main);">
+                Autonomous AI &amp; Next-Gen Test Engineering
+              </h3>
+              <p style="margin-bottom: 1rem;">
+                I actively spearhead AI-assisted quality workflows, leveraging Atlassian Rovo agents, Claude, and LLM prompt engineering to generate synthetic banking datasets, identify combinatorial edge cases, and automate test scenario expansions.
+              </p>
+              <p>
+                This pairs machine intelligence with rigorous SDET patterns, allowing development squads to release with speed and zero flakiness.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TECH ARSENAL SECTION ===================== -->
+      <section class="section" id="tech-stack" style="background: var(--bg-subtle);">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">02 // Technical Arsenal</span>
+            <h2 class="section-title">Built for Full-Spectrum Verification</h2>
+            <p class="section-subtitle">
+              Every language, framework, and utility leveraged daily to engineer fault-tolerant systems.
+            </p>
           </div>
 
+          <!-- Category Filter Tabs -->
+          <div class="filter-tabs reveal" role="tablist" aria-label="Filter tech stack">
+            <button class="filter-btn active" data-filter="all" type="button">All Technologies (16)</button>
+            <button class="filter-btn" data-filter="automation" type="button">Automation &amp; UI</button>
+            <button class="filter-btn" data-filter="api" type="button">API &amp; Event Streaming</button>
+            <button class="filter-btn" data-filter="ai" type="button">AI &amp; Autonomous QA</button>
+            <button class="filter-btn" data-filter="devops" type="button">CI/CD &amp; Cloud</button>
+            <button class="filter-btn" data-filter="mobile" type="button">Mobile QA</button>
+          </div>
+
+          <!-- Tech Stack Grid -->
           <div class="tech-grid">
+            <!-- 1. Playwright -->
+            <article class="tech-card reveal" data-category="automation">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Playwright</h3>
+                <span class="tech-card-tag">Primary Driver</span>
+              </div>
+              <p class="tech-card-desc">
+                Architect of enterprise TypeScript Playwright frameworks. Zero-trust storage states, custom fixtures, parallel workers, and visual regression.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">TypeScript</span>
+                <span class="tech-mini-pill">Playwright-BDD</span>
+                <span class="tech-mini-pill">Page Object Model</span>
+              </div>
+            </article>
 
-            <div class="tech-category reveal" data-delay="0">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">{ }</span>
-                <h3 class="tech-cat-label">Programming Languages</h3>
+            <!-- 2. Karate DSL -->
+            <article class="tech-card reveal" data-category="api">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Karate DSL</h3>
+                <span class="tech-card-tag">API Automation</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-lang">TypeScript</span>
-                <span class="tech-pill pill-lang">JavaScript</span>
-                <span class="tech-pill pill-lang">Java</span>
-                <span class="tech-pill pill-lang">Dart</span>
-                <span class="tech-pill pill-lang">Python</span>
-                <span class="tech-pill pill-lang">SQL</span>
-                <span class="tech-pill pill-lang">Gherkin / BDD</span>
+              <p class="tech-card-desc">
+                High-performance API contract validation, schema invariance verification, and automated JSON/XML response assertion.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">REST APIs</span>
+                <span class="tech-mini-pill">JSON Schema</span>
+                <span class="tech-mini-pill">Multi-Env</span>
               </div>
-            </div>
+            </article>
 
-            <div class="tech-category reveal" data-delay="80">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">⚙</span>
-                <h3 class="tech-cat-label">Test Automation</h3>
+            <!-- 3. Kafka & Event Stream Validation -->
+            <article class="tech-card reveal" data-category="api">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Apache Kafka</h3>
+                <span class="tech-card-tag">Event Streaming</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-test">Playwright</span>
-                <span class="tech-pill pill-test">Playwright-BDD</span>
-                <span class="tech-pill pill-test">WebdriverIO</span>
-                <span class="tech-pill pill-test">Selenium WebDriver</span>
-                <span class="tech-pill pill-test">Karate DSL</span>
-                <span class="tech-pill pill-test">Cucumber</span>
-                <span class="tech-pill pill-test">TestNG</span>
+              <p class="tech-card-desc">
+                Validating distributed asynchronous message queues, consumer idempotency, transaction event schemas, and latency SLAs.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">Event Idempotency</span>
+                <span class="tech-mini-pill">Pub/Sub</span>
+                <span class="tech-mini-pill">Schema Registry</span>
               </div>
-            </div>
+            </article>
 
-            <div class="tech-category reveal" data-delay="160">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">⇄</span>
-                <h3 class="tech-cat-label">API &amp; Data</h3>
+            <!-- 4. AI & LLM Tools -->
+            <article class="tech-card reveal" data-category="ai">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">AI &amp; LLM Engineering</h3>
+                <span class="tech-card-tag">Autonomous QA</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-api">Postman</span>
-                <span class="tech-pill pill-api">Bruno</span>
-                <span class="tech-pill pill-api">REST APIs</span>
-                <span class="tech-pill pill-api">MongoDB</span>
-                <span class="tech-pill pill-api">Microsoft SQL</span>
-                <span class="tech-pill pill-api">Kafka</span>
-                <span class="tech-pill pill-api">GraphQL</span>
+              <p class="tech-card-desc">
+                Atlassian Rovo agent workflows, GitHub Copilot, synthetic boundary test data generation, and automated edge-case prompt design.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">Atlassian Rovo</span>
+                <span class="tech-mini-pill">Prompt Engineering</span>
+                <span class="tech-mini-pill">Synthetic Data</span>
               </div>
-            </div>
+            </article>
 
-            <div class="tech-category reveal" data-delay="240">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">⬡</span>
-                <h3 class="tech-cat-label">CI / CD &amp; DevOps</h3>
+            <!-- 5. Azure DevOps & CI/CD -->
+            <article class="tech-card reveal" data-category="devops">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Azure DevOps &amp; CI/CD</h3>
+                <span class="tech-card-tag">Pipeline Delivery</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-devops">Azure DevOps</span>
-                <span class="tech-pill pill-devops">Jenkins</span>
-                <span class="tech-pill pill-devops">GitHub Actions</span>
-                <span class="tech-pill pill-devops">GitLab CI</span>
-                <span class="tech-pill pill-devops">Git</span>
-                <span class="tech-pill pill-devops">Docker</span>
+              <p class="tech-card-desc">
+                Configuring automated CI test gates, matrix shard execution, Allure HTML reporting, and Slack/Teams release notifications.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">Azure Pipelines</span>
+                <span class="tech-mini-pill">GitHub Actions</span>
+                <span class="tech-mini-pill">Docker</span>
               </div>
-            </div>
+            </article>
 
-            <div class="tech-category tech-category-ai reveal" data-delay="0">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">✦</span>
-                <h3 class="tech-cat-label">AI &amp; LLM Tools</h3>
+            <!-- 6. Flutter & Mobile QA -->
+            <article class="tech-card reveal" data-category="mobile">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Flutter &amp; Mobile Testing</h3>
+                <span class="tech-card-tag">Mobile Platforms</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-ai">GitHub Copilot</span>
-                <span class="tech-pill pill-ai">Atlassian Rovo</span>
-                <span class="tech-pill pill-ai">ChatGPT / GPT-4o</span>
-                <span class="tech-pill pill-ai">Claude (Anthropic)</span>
-                <span class="tech-pill pill-ai">Cursor AI</span>
-                <span class="tech-pill pill-ai">LLM Test Design</span>
-                <span class="tech-pill pill-ai">Prompt Engineering</span>
-                <span class="tech-pill pill-ai">AI Data Generation</span>
+              <p class="tech-card-desc">
+                Mobile application testing across iOS and Android simulators &amp; physical devices. Dart execution and offline sync checks.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">Dart</span>
+                <span class="tech-mini-pill">Android Studio</span>
+                <span class="tech-mini-pill">Xcode</span>
               </div>
-            </div>
+            </article>
 
-            <div class="tech-category reveal" data-delay="80">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">◈</span>
-                <h3 class="tech-cat-label">Mobile</h3>
+            <!-- 7. Database Integrity -->
+            <article class="tech-card reveal" data-category="api">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">SQL &amp; MongoDB</h3>
+                <span class="tech-card-tag">Data Layer</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-mobile">Flutter</span>
-                <span class="tech-pill pill-mobile">Dart</span>
-                <span class="tech-pill pill-mobile">Android</span>
-                <span class="tech-pill pill-mobile">iOS</span>
-                <span class="tech-pill pill-mobile">Android Studio</span>
-                <span class="tech-pill pill-mobile">Xcode</span>
+              <p class="tech-card-desc">
+                Data pipeline validation, state persistence assertions, database migration checks, and transactional rollback tests.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">Microsoft SQL</span>
+                <span class="tech-mini-pill">MongoDB Atlas</span>
+                <span class="tech-mini-pill">Data Invariance</span>
               </div>
-            </div>
+            </article>
 
-            <div class="tech-category reveal" data-delay="160">
-              <div class="tech-cat-header">
-                <span class="tech-cat-icon">◫</span>
-                <h3 class="tech-cat-label">Project &amp; Collaboration</h3>
+            <!-- 8. WebdriverIO & Selenium -->
+            <article class="tech-card reveal" data-category="automation">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Selenium &amp; WDIO</h3>
+                <span class="tech-card-tag">Legacy Migration</span>
               </div>
-              <div class="tech-pills">
-                <span class="tech-pill pill-pm">JIRA</span>
-                <span class="tech-pill pill-pm">Confluence</span>
-                <span class="tech-pill pill-pm">Azure Boards</span>
-                <span class="tech-pill pill-pm">Slack</span>
-                <span class="tech-pill pill-pm">Agile / Scrum</span>
-                <span class="tech-pill pill-pm">Code Review</span>
+              <p class="tech-card-desc">
+                Extensive track record modernizing legacy WebdriverIO and Selenium Java suites into lightweight Playwright architectures.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">WDIO</span>
+                <span class="tech-mini-pill">Selenium 4</span>
+                <span class="tech-mini-pill">TestNG</span>
               </div>
-            </div>
-
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- ===================== EXPERIENCE ===================== -->
-      <section id="experience" class="experience section-shell">
-        <div class="section-heading reveal">
-          <p class="eyebrow">04 / Experience</p>
-          <h2>Turning release risk into <em>clarity.</em></h2>
-        </div>
-        <div class="timeline">
-          <div class="timeline-line" aria-hidden="true">
-            <div class="timeline-line-inner" id="timelineProgress"></div>
+      <!-- ===================== CODE SHOWCASE ===================== -->
+      <section class="section" id="code-showcase">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">03 // Code Quality &amp; Architecture</span>
+            <h2 class="section-title">How a Senior SDET Writes Code</h2>
+            <p class="section-subtitle">
+              Inspect real patterns: zero-trust auth fixtures, distributed Kafka stream assertions, and AI test generators.
+            </p>
           </div>
-          <article class="timeline-item reveal is-active">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-date">Mar 2026 — Present</div>
-            <div class="timeline-content">
-              <p class="company">Publicis Sapient <span>• Mumbai, India</span></p>
-              <h3>Senior Quality Engineer L1</h3>
-              <p>Own end-to-end Playwright automation strategy across UI and API layers. Build LLM-assisted test design workflows, validate data integrity across APIs, Kafka, MongoDB, and SQL, and mentor engineers on framework design and debugging.</p>
-              <div class="tags">
-                <span>Playwright</span><span>TypeScript</span><span>Playwright-BDD</span>
-                <span>Bruno</span><span>Postman</span><span>LLM testing</span>
-                <span>Azure DevOps</span><span>JIRA</span><span>Microsoft SQL</span>
-                <span>Kafka</span><span>Leadership</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-date">Nov 2022 — Mar 2026</div>
-            <div class="timeline-content">
-              <p class="company">Publicis Sapient <span>• Mumbai, India</span></p>
-              <h3>Quality Engineer L2</h3>
-              <p>Led the WDIO-to-Playwright migration and built API suites with Karate DSL. Standardized team automation patterns, created reusable utilities, and integrated continuous testing into Azure DevOps pipelines.</p>
-              <div class="tags">
-                <span>WDIO</span><span>TypeScript</span><span>Karate DSL</span>
-                <span>Azure DevOps</span><span>Cucumber</span><span>Rest API</span>
-              </div>
-            </div>
-          </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-dot" aria-hidden="true"></div>
-            <div class="timeline-date">Feb 2022 — Nov 2022</div>
-            <div class="timeline-content">
-              <p class="company">Pacific IT Consulting <span>• Bengaluru, India</span></p>
-              <h3>Software Quality Analyst</h3>
-              <p>Tested Flutter mobile experiences across Android and iOS, created Selenium regression automation, and partnered with developers on exploratory testing, root-cause analysis, and release validation.</p>
-              <div class="tags">
-                <span>Flutter</span><span>Selenium</span><span>Mobile QA</span>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
 
-      <!-- ===================== PROJECTS ===================== -->
-      <section id="projects" class="projects section-shell">
-        <div class="projects-top reveal">
-          <div>
-            <p class="eyebrow">05 / Selected projects</p>
-            <h2>Where precision<br />matters <em>most.</em></h2>
+          <div class="code-showcase-box reveal">
+            <div class="code-nav-bar">
+              <div class="code-tabs">
+                <button class="code-tab active" data-snippet="fixture" type="button">
+                  banking-fixture.ts
+                </button>
+                <button class="code-tab" data-snippet="kafka" type="button">
+                  kafka-payment-assertion.spec.ts
+                </button>
+                <button class="code-tab" data-snippet="ai" type="button">
+                  rovo-playwright-synth.ts
+                </button>
+              </div>
+
+              <button class="copy-code-btn" id="copyCodeBtn" type="button" aria-label="Copy code snippet">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+                  <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                </svg>
+                Copy Code
+              </button>
+            </div>
+
+            <pre class="code-content-block" id="codeDisplayBlock">
+              <!-- Populated dynamically by snippets.js -->
+            </pre>
           </div>
-          <p>Two domains. One consistent goal: create dependable signals before customers feel the risk.</p>
-        </div>
-        <div class="project-grid">
-          <article class="project-card dark reveal" data-tilt>
-            <div class="project-index">01</div>
-            <p class="project-type">Core banking · Fintech</p>
-            <h3>OSB<br /><span>One Savings Bank</span></h3>
-            <p>End-to-end quality for onboarding, payments, loan processing, and high-stakes AML &amp; sanctions screening across a distributed financial ecosystem.</p>
-            <ul>
-              <li>Moved the core UI suite from WDIO to Playwright</li>
-              <li>Validated Mambu, FusionAuth &amp; Salesforce data flows</li>
-              <li>Tested compliance scenarios with ComplyAdvantage</li>
-            </ul>
-            <div class="project-tools">Playwright · Karate DSL · MongoDB · SQL</div>
-          </article>
-          <article class="project-card warm reveal" data-tilt>
-            <div class="project-index">02</div>
-            <p class="project-type">Mobile · Consumer platform</p>
-            <h3>Robinhood<br /><span>SuperApp</span></h3>
-            <p>Mobile and backend validation for high-frequency user flows, data synchronization, and third-party integrations across Android and iOS.</p>
-            <ul>
-              <li>Validated Flutter UI behavior across devices</li>
-              <li>Tested REST APIs and real-time data synchronization</li>
-              <li>Supported regression and performance readiness</li>
-            </ul>
-            <div class="project-tools">Flutter · Dart · Postman · JIRA</div>
-          </article>
         </div>
       </section>
 
-      <!-- ===================== CONTACT ===================== -->
-      <section class="contact section-shell reveal">
-        <div class="contact-bg" aria-hidden="true">
-          <div class="contact-orb contact-orb-1"></div>
-          <div class="contact-orb contact-orb-2"></div>
+      <!-- ===================== SELECTED PROJECTS ===================== -->
+      <section class="section" id="projects" style="background: var(--bg-subtle);">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">04 // Flagship Projects</span>
+            <h2 class="section-title">Where Precision Matters Most</h2>
+            <p class="section-subtitle">
+              Mission-critical banking systems and consumer applications protected by automated quality engineering.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: OSB -->
+            <article class="project-card reveal" data-delay="0">
+              <div class="project-top-meta">
+                <span class="project-domain">Core Banking &bull; Fintech</span>
+                <span class="project-number">01</span>
+              </div>
+              <h3 class="project-title">
+                One Savings Bank (OSB)
+                <span>Distributed Financial Ecosystem</span>
+              </h3>
+              <p class="project-summary">
+                End-to-end quality architecture for digital onboarding, customer payments, lending loan lifecycles, and high-concurrency AML &amp; sanctions screening across UK banking regulations.
+              </p>
+              <ul class="project-highlights">
+                <li>Migrated core web suite from WebdriverIO to Playwright TypeScript, reducing test run time by 60%.</li>
+                <li>Validated critical Mambu ledger accounting balance invariants and FusionAuth identity tokens.</li>
+                <li>Automated regulatory compliance scenarios against ComplyAdvantage sanctions API.</li>
+                <li>Engineered resilient Kafka event listeners verifying transaction state transitions.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tech-mini-pill">Playwright</span>
+                <span class="tech-mini-pill">TypeScript</span>
+                <span class="tech-mini-pill">Karate DSL</span>
+                <span class="tech-mini-pill">Kafka</span>
+                <span class="tech-mini-pill">MongoDB</span>
+                <span class="tech-mini-pill">Azure DevOps</span>
+              </div>
+            </article>
+
+            <!-- Project 2: Robinhood SuperApp -->
+            <article class="project-card reveal" data-delay="150">
+              <div class="project-top-meta">
+                <span class="project-domain">Consumer Platform &bull; Mobile</span>
+                <span class="project-number">02</span>
+              </div>
+              <h3 class="project-title">
+                Robinhood SuperApp
+                <span>High-Frequency Mobile Experiences</span>
+              </h3>
+              <p class="project-summary">
+                Mobile and backend regression verification for fast-moving customer journeys, real-time market data synchronization, and third-party financial service integrations.
+              </p>
+              <ul class="project-highlights">
+                <li>Validated Flutter cross-platform UI behavior across multiple Android and iOS device form factors.</li>
+                <li>Designed automated REST API suites validating sub-second quote delivery and portfolio balance calculations.</li>
+                <li>Standardized exploratory charter testing to uncover latency edge cases during peak market hours.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tech-mini-pill">Flutter</span>
+                <span class="tech-mini-pill">Dart</span>
+                <span class="tech-mini-pill">REST APIs</span>
+                <span class="tech-mini-pill">Postman</span>
+                <span class="tech-mini-pill">JIRA</span>
+              </div>
+            </article>
+          </div>
         </div>
-        <p class="eyebrow">06 / Contact</p>
-        <h2>Let's make quality<br /><em>a competitive edge.</em></h2>
-        <div class="contact-links">
-          <a href="mailto:jitendrait291993@gmail.com">jitendrait291993@gmail.com <span>↗</span></a>
-          <a href="tel:+918169075328">+91 8169075328 <span>↗</span></a>
-        </div>
-        <div class="contact-links contact-links-social">
-          <a href="https://www.linkedin.com/in/jitendra-vishwakarma-02091993j/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
-          <a href="https://github.com/Jitendra-02091993" target="_blank" rel="noopener">GitHub <span>↗</span></a>
-        </div>
-        <p class="location">Mumbai, Maharashtra, India · English / Hindi / Marathi</p>
       </section>
 
+      <!-- ===================== EXPERIENCE TIMELINE ===================== -->
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">05 // Career Trajectory</span>
+            <h2 class="section-title">Track Record of Delivery</h2>
+            <p class="section-subtitle">
+              4.5+ years of driving test strategy, framework modernization, and release confidence.
+            </p>
+          </div>
+
+          <div class="timeline">
+            <!-- Role 1 -->
+            <div class="timeline-item active reveal">
+              <span class="timeline-node"></span>
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <div>
+                    <h3 class="timeline-role">Senior Quality Engineer L1</h3>
+                    <p class="timeline-company">Publicis Sapient &bull; Mumbai, India</p>
+                  </div>
+                  <span class="timeline-period">Mar 2026 — Present</span>
+                </div>
+                <p class="timeline-desc">
+                  Own end-to-end automation architecture for core banking clients. Lead Playwright TypeScript framework design, integrate AI-driven testing workflows with Atlassian Rovo, and validate distributed event streams via Kafka, MongoDB, and Microsoft SQL.
+                </p>
+                <div class="tech-pill-list">
+                  <span class="tech-mini-pill">Playwright</span>
+                  <span class="tech-mini-pill">TypeScript</span>
+                  <span class="tech-mini-pill">Kafka</span>
+                  <span class="tech-mini-pill">Atlassian Rovo</span>
+                  <span class="tech-mini-pill">Azure DevOps</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Role 2 -->
+            <div class="timeline-item reveal">
+              <span class="timeline-node"></span>
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <div>
+                    <h3 class="timeline-role">Quality Engineer L2</h3>
+                    <p class="timeline-company">Publicis Sapient &bull; Mumbai, India</p>
+                  </div>
+                  <span class="timeline-period">Nov 2022 — Mar 2026</span>
+                </div>
+                <p class="timeline-desc">
+                  Spearheaded the legacy WDIO-to-Playwright migration, slashing CI regression execution time by 60%. Built automated API test suites using Karate DSL, created shared test fixtures, and established quality gates in Azure DevOps pipelines.
+                </p>
+                <div class="tech-pill-list">
+                  <span class="tech-mini-pill">WebdriverIO</span>
+                  <span class="tech-mini-pill">Karate DSL</span>
+                  <span class="tech-mini-pill">Cucumber BDD</span>
+                  <span class="tech-mini-pill">REST APIs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Role 3 -->
+            <div class="timeline-item reveal">
+              <span class="timeline-node"></span>
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <div>
+                    <h3 class="timeline-role">Software Quality Analyst</h3>
+                    <p class="timeline-company">Pacific IT Consulting &bull; Bengaluru, India</p>
+                  </div>
+                  <span class="timeline-period">Feb 2022 — Nov 2022</span>
+                </div>
+                <p class="timeline-desc">
+                  Conducted end-to-end mobile testing for Flutter applications across Android and iOS platforms. Formulated Selenium regression test scripts and partnered with product teams on defect root-cause analysis.
+                </p>
+                <div class="tech-pill-list">
+                  <span class="tech-mini-pill">Flutter</span>
+                  <span class="tech-mini-pill">Selenium</span>
+                  <span class="tech-mini-pill">Mobile QA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT SECTION ===================== -->
+      <section class="section" id="contact" style="background: var(--bg-subtle);">
+        <div class="container">
+          <div class="contact-card reveal">
+            <span class="section-eyebrow">06 // Connect</span>
+            <h2 class="section-title">Ready to Elevate Your Quality Strategy?</h2>
+            <p class="section-subtitle" style="max-width: 580px;">
+              Whether you are scaling an automation framework from scratch, migrating legacy suites to Playwright, or integrating AI testing in fintech, let's connect.
+            </p>
+
+            <div class="contact-channels">
+              <button
+                class="contact-channel-btn copy-email-btn"
+                type="button"
+                data-email="jitendrait291993@gmail.com"
+              >
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                jitendrait291993@gmail.com (Copy)
+              </button>
+
+              <a class="contact-channel-btn" href="tel:+918169075328">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                +91 8169075328
+              </a>
+
+              <a
+                class="contact-channel-btn"
+                href="https://www.linkedin.com/in/jitendra-vishwakarma-02091993j/"
+                target="_blank"
+                rel="noopener"
+              >
+                LinkedIn Profile &nearr;
+              </a>
+
+              <a
+                class="contact-channel-btn"
+                href="https://github.com/Jitendra-02091993"
+                target="_blank"
+                rel="noopener"
+              >
+                GitHub Profile &nearr;
+              </a>
+            </div>
+
+            <p style="font-size: var(--text-xs); color: var(--text-dim); margin-top: 0.5rem;">
+              Mumbai, Maharashtra, India &bull; English / Hindi / Marathi &bull; Open to Senior SDET &amp; Lead Roles
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <a class="brand" href="#top">JV<span>.</span></a>
-      <p>Designed to ship confidence.</p>
-      <nav class="footer-links" aria-label="Social links">
-        <a href="https://www.linkedin.com/in/jitendra-vishwakarma-02091993j/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/Jitendra-02091993" target="_blank" rel="noopener">GitHub</a>
-      </nav>
-      <p>© <span id="year"></span> Jitendra Vishwakarma</p>
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div style="display: flex; align-items: center; gap: 0.75rem;">
+          <span class="brand-badge" style="width: 28px; height: 28px; font-size: 0.75rem;">JV</span>
+          <span>&copy; <span id="yearSpan"></span> Jitendra Vishwakarma. Built with clean modular architecture.</span>
+        </div>
+
+        <div style="display: flex; gap: 1.25rem;">
+          <a href="#top" style="color: var(--text-dim); transition: color var(--transition-fast);">
+            Back to Top &uarr;
+          </a>
+        </div>
+      </div>
     </footer>
 
-    <noscript>
-      <style>
-        .reveal { opacity: 1 !important; transform: none !important; }
-        .hero-animate { opacity: 1 !important; transform: none !important; }
-      </style>
-    </noscript>
-
-    <!-- 3D & Animation libraries — loaded before site script -->
-    <script src="https://cdn.jsdelivr.net/npm/three@0.163.0/build/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
-    <script src="script.js"></script>
+    <!-- Modular Application Scripts -->
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/test-runner.js"></script>
+    <script src="assets/js/snippets.js"></script>
+    <script src="assets/js/filter.js"></script>
+    <script src="assets/js/app.js"></script>
   </body>
 </html>
