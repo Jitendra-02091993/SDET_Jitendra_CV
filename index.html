@@ -145,6 +145,10 @@
               <span class="status-badge">
                 <span>📍 Mumbai, India</span>
               </span>
+              <span class="status-badge open-to-work-badge">
+                <span class="status-dot pulse" style="background:var(--color-success);box-shadow:0 0 10px var(--color-success);"></span>
+                <span style="color:var(--color-success);font-weight:700;">Open to Work</span>
+              </span>
             </div>
 
             <h1 class="hero-title">
@@ -153,7 +157,7 @@
             </h1>
 
             <p class="hero-description">
-              Senior QA Automation Engineer &amp; SDET with 4.5+ years of experience engineering high-velocity Playwright frameworks, distributed system validation (Kafka, REST, SQL), and AI-driven quality pipelines for tier-1 banking and fintech platforms.
+              Senior QA Automation Engineer &amp; SDET with 4.8+ years of experience engineering high-velocity Playwright frameworks, distributed system validation (Kafka, REST, SQL), and AI-driven quality pipelines for tier-1 banking and fintech platforms.
             </p>
 
             <div class="hero-cta-group">
@@ -202,8 +206,32 @@
             </div>
           </div>
 
-          <!-- Right Column: Interactive SDET Terminal & Test Runner -->
+          <!-- Right Column: Profile Card on Top, Terminal Below -->
           <div class="hero-visual">
+
+            <!-- Profile Glance Card — TOP position, recruiter-first -->
+            <div class="profile-glance-card">
+              <!-- Avatar with spinning gradient ring -->
+              <div class="profile-avatar-wrap">
+                <img
+                  src="assets/images/profile.jpg"
+                  alt="Jitendra Vishwakarma — Senior SDET"
+                  class="profile-avatar-thumb"
+                  onerror="this.src='profile.jpg'"
+                />
+                <span class="profile-avatar-badge" aria-hidden="true"></span>
+              </div>
+              <div class="profile-glance-details">
+                <h4>Jitendra Vishwakarma</h4>
+                <p>Senior Quality Engineer L1 &bull; Publicis Sapient &bull; 4.5+ Yrs SDET</p>
+                <span class="profile-glance-availability">
+                  <span class="avail-dot"></span>
+                  Open to Senior SDET &amp; Lead Roles
+                </span>
+              </div>
+            </div>
+
+            <!-- Test Runner Card — below profile -->
             <div class="test-runner-card">
               <div class="terminal-header">
                 <div class="terminal-dots">
@@ -239,19 +267,6 @@
               </div>
             </div>
 
-            <!-- Profile Glance Card -->
-            <div class="profile-glance-card">
-              <img
-                src="assets/images/profile.jpg"
-                alt="Jitendra Vishwakarma"
-                class="profile-avatar-thumb"
-                onerror="this.src='profile.jpg'"
-              />
-              <div class="profile-glance-details">
-                <h4>Jitendra Vishwakarma</h4>
-                <p>Senior Quality Engineer L1 &bull; Publicis Sapient &bull; 4.5+ Yrs SDET</p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -368,15 +383,33 @@
               </p>
               <div class="tech-pill-list">
                 <span class="tech-mini-pill">TypeScript</span>
+                <span class="tech-mini-pill">NX Monorepo</span>
+                <span class="tech-mini-pill">PNPM</span>
                 <span class="tech-mini-pill">Playwright-BDD</span>
                 <span class="tech-mini-pill">Page Object Model</span>
               </div>
             </article>
 
-            <!-- 2. Karate DSL -->
+            <!-- 2. WebdriverIO & Selenium -->
+            <article class="tech-card reveal" data-category="automation">
+              <div class="tech-card-header">
+                <h3 class="tech-card-title">Selenium &amp; WDIO</h3>
+                <span class="tech-card-tag">Legacy Migration</span>
+              </div>
+              <p class="tech-card-desc">
+                Extensive track record modernizing legacy WebdriverIO and Selenium Java suites into lightweight Playwright architectures.
+              </p>
+              <div class="tech-pill-list">
+                <span class="tech-mini-pill">WDIO</span>
+                <span class="tech-mini-pill">Selenium 4</span>
+                <span class="tech-mini-pill">TestNG</span>
+              </div>
+            </article>
+
+            <!-- 3. Karate DSL -->
             <article class="tech-card reveal" data-category="api">
               <div class="tech-card-header">
-                <h3 class="tech-card-title">Karate DSL</h3>
+                <h3 class="tech-card-title">Bruno, Postman, Karate DSL</h3>
                 <span class="tech-card-tag">API Automation</span>
               </div>
               <p class="tech-card-desc">
@@ -389,7 +422,7 @@
               </div>
             </article>
 
-            <!-- 3. Kafka & Event Stream Validation -->
+            <!-- 4. Kafka & Event Stream Validation -->
             <article class="tech-card reveal" data-category="api">
               <div class="tech-card-header">
                 <h3 class="tech-card-title">Apache Kafka</h3>
@@ -405,7 +438,7 @@
               </div>
             </article>
 
-            <!-- 4. AI & LLM Tools -->
+            <!-- 5. AI & LLM Tools -->
             <article class="tech-card reveal" data-category="ai">
               <div class="tech-card-header">
                 <h3 class="tech-card-title">AI &amp; LLM Engineering</h3>
@@ -415,13 +448,16 @@
                 Atlassian Rovo agent workflows, GitHub Copilot, synthetic boundary test data generation, and automated edge-case prompt design.
               </p>
               <div class="tech-pill-list">
-                <span class="tech-mini-pill">Atlassian Rovo</span>
+                <span class="tech-mini-pill">Atlassian Rovo Agent</span>
+                <span class="tech-mini-pill">Langchain</span>
+                <span class="tech-mini-pill">Langraph</span>
+                <span class="tech-mini-pill">N8N Workflow Automation</span>
                 <span class="tech-mini-pill">Prompt Engineering</span>
                 <span class="tech-mini-pill">Synthetic Data</span>
               </div>
             </article>
 
-            <!-- 5. Azure DevOps & CI/CD -->
+            <!-- 6. Azure DevOps & CI/CD -->
             <article class="tech-card reveal" data-category="devops">
               <div class="tech-card-header">
                 <h3 class="tech-card-title">Azure DevOps &amp; CI/CD</h3>
@@ -432,12 +468,13 @@
               </p>
               <div class="tech-pill-list">
                 <span class="tech-mini-pill">Azure Pipelines</span>
+                <span class="tech-mini-pill">Jenkins</span>
                 <span class="tech-mini-pill">GitHub Actions</span>
                 <span class="tech-mini-pill">Docker</span>
               </div>
             </article>
 
-            <!-- 6. Flutter & Mobile QA -->
+            <!-- 7. Flutter & Mobile QA -->
             <article class="tech-card reveal" data-category="mobile">
               <div class="tech-card-header">
                 <h3 class="tech-card-title">Flutter &amp; Mobile Testing</h3>
@@ -453,7 +490,7 @@
               </div>
             </article>
 
-            <!-- 7. Database Integrity -->
+            <!-- 8. Database Integrity -->
             <article class="tech-card reveal" data-category="api">
               <div class="tech-card-header">
                 <h3 class="tech-card-title">SQL &amp; MongoDB</h3>
@@ -466,22 +503,6 @@
                 <span class="tech-mini-pill">Microsoft SQL</span>
                 <span class="tech-mini-pill">MongoDB Atlas</span>
                 <span class="tech-mini-pill">Data Invariance</span>
-              </div>
-            </article>
-
-            <!-- 8. WebdriverIO & Selenium -->
-            <article class="tech-card reveal" data-category="automation">
-              <div class="tech-card-header">
-                <h3 class="tech-card-title">Selenium &amp; WDIO</h3>
-                <span class="tech-card-tag">Legacy Migration</span>
-              </div>
-              <p class="tech-card-desc">
-                Extensive track record modernizing legacy WebdriverIO and Selenium Java suites into lightweight Playwright architectures.
-              </p>
-              <div class="tech-pill-list">
-                <span class="tech-mini-pill">WDIO</span>
-                <span class="tech-mini-pill">Selenium 4</span>
-                <span class="tech-mini-pill">TestNG</span>
               </div>
             </article>
           </div>
@@ -595,6 +616,51 @@
                 <span class="tech-mini-pill">JIRA</span>
               </div>
             </article>
+
+            <!-- Project 3: SDET Banking App (Automation Practice) -->
+            <article class="project-card reveal" data-delay="300">
+              <div class="project-top-meta">
+                <span class="project-domain">SDET Practice &bull; Vibe Coding</span>
+                <span class="project-number">03</span>
+              </div>
+              <h3 class="project-title">
+                Full-Stack Banking App
+                <span>Automation Practice Platform</span>
+              </h3>
+              <p class="project-summary">
+                A complete banking web application purpose-built for SDET automation practice, engineered using vibe coding. Features user authentication, real-time account management, deposits, withdrawals, and transaction history — all designed as prime targets for Playwright test suites.
+              </p>
+              <ul class="project-highlights">
+                <li>Built end-to-end banking flows: login, registration, deposit, withdrawal &amp; fund transfers.</li>
+                <li>Designed with automation-friendly selectors and predictable UI state for robust test anchoring.</li>
+                <li>Covers key SDET scenarios: form validation, negative testing, boundary conditions &amp; session management.</li>
+                <li>Deployed on Vercel for anytime-access CI pipeline integration and remote test execution.</li>
+              </ul>
+              <div class="project-tags">
+                <span class="tech-mini-pill">SDET Practice</span>
+                <span class="tech-mini-pill">Playwright</span>
+                <span class="tech-mini-pill">Vibe Coding</span>
+                <span class="tech-mini-pill">Vercel</span>
+                <span class="tech-mini-pill">Banking Flows</span>
+                <span class="tech-mini-pill">Test Automation</span>
+              </div>
+              <div class="project-links" style="margin-top: 1.25rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                <a
+                  class="btn btn-primary btn-sm"
+                  href="https://banking-app-nine-pi.vercel.app/"
+                  target="_blank"
+                  rel="noopener"
+                  style="display: inline-flex; align-items: center; gap: 0.4rem;"
+                >
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                  Live App &nearr;
+                </a>
+                <span class="tech-mini-pill" style="display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.4rem 0.9rem;">
+                  <span style="width:7px;height:7px;border-radius:50%;background:#22c55e;display:inline-block;"></span>
+                  Live on Vercel
+                </span>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -628,6 +694,14 @@
                 <div class="tech-pill-list">
                   <span class="tech-mini-pill">Playwright</span>
                   <span class="tech-mini-pill">TypeScript</span>
+                  <span class="tech-mini-pill">LLM</span>
+                  <span class="tech-mini-pill">Bruno</span>
+                  <span class="tech-mini-pill">Mambu</span>
+                  <span class="tech-mini-pill">Salesforce</span>
+                  <span class="tech-mini-pill">JIRA</span>
+                  <span class="tech-mini-pill">Comply Advantage</span>
+                  <span class="tech-mini-pill">N8N</span>
+                  <span class="tech-mini-pill">Automa Chrome Extensions Workflow Automation</span>
                   <span class="tech-mini-pill">Kafka</span>
                   <span class="tech-mini-pill">Atlassian Rovo</span>
                   <span class="tech-mini-pill">Azure DevOps</span>
@@ -653,6 +727,7 @@
                   <span class="tech-mini-pill">WebdriverIO</span>
                   <span class="tech-mini-pill">Karate DSL</span>
                   <span class="tech-mini-pill">Cucumber BDD</span>
+                  <span class="tech-mini-pill">Postman</span>
                   <span class="tech-mini-pill">REST APIs</span>
                 </div>
               </div>
@@ -665,7 +740,7 @@
                 <div class="timeline-header">
                   <div>
                     <h3 class="timeline-role">Software Quality Analyst</h3>
-                    <p class="timeline-company">Pacific IT Consulting &bull; Bengaluru, India</p>
+                    <p class="timeline-company">Pacific IT Consulting &bull; Bengaluru, India (Client Publicis Sapient)</p>
                   </div>
                   <span class="timeline-period">Feb 2022 — Nov 2022</span>
                 </div>

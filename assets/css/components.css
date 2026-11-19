@@ -244,6 +244,20 @@
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-full);
   color: var(--text-muted);
+  transition: all var(--transition-fast);
+}
+
+/* Open to Work badge — high-visibility green glow */
+.open-to-work-badge {
+  border-color: rgba(16, 185, 129, 0.45);
+  background: rgba(16, 185, 129, 0.08);
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.15);
+  animation: openToWorkPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes openToWorkPulse {
+  0%, 100% { box-shadow: 0 0 10px rgba(16, 185, 129, 0.15); }
+  50%       { box-shadow: 0 0 22px rgba(16, 185, 129, 0.35); }
 }
 
 .status-dot {
@@ -283,6 +297,12 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  animation: heroContentEntrance 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes heroContentEntrance {
+  from { opacity: 0; transform: translateX(-28px); }
+  to   { opacity: 1; transform: translateX(0); }
 }
 
 .hero-badge-row {
@@ -354,6 +374,12 @@
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
+  animation: heroVisualEntrance 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+}
+
+@keyframes heroVisualEntrance {
+  from { opacity: 0; transform: translateX(32px); }
+  to   { opacity: 1; transform: translateX(0); }
 }
 
 .test-runner-card {
@@ -509,35 +535,161 @@
   color: var(--text-dim);
 }
 
-/* Profile Mini-Card */
+/* ============================================================
+   PROFILE GLANCE CARD — Recruiter-first, premium presence
+   ============================================================ */
 .profile-glance-card {
   display: flex;
   align-items: center;
-  gap: 1rem;
-  padding: 0.85rem 1.15rem;
+  gap: 1.1rem;
+  padding: 1rem 1.35rem;
+  background: linear-gradient(135deg, var(--surface-card) 0%, var(--surface-elevated) 100%);
+  border: 1px solid var(--border-active);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 0 0 1px var(--color-primary-glow), var(--shadow-md), 0 0 28px var(--color-primary-glow);
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+  animation: profileCardEntrance 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.profile-glance-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(99,102,241,0.07) 0%, rgba(16,185,129,0.04) 100%);
+  pointer-events: none;
+}
+
+.profile-glance-card:hover {
+  transform: translateY(-3px) scale(1.012);
+  box-shadow: 0 0 0 1px rgba(99,102,241,0.5), var(--shadow-lg), 0 0 42px rgba(99,102,241,0.3);
+}
+
+/* Spinning gradient ring around avatar */
+.profile-avatar-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.profile-avatar-wrap::before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 14px;
+  background: conic-gradient(
+    from 0deg,
+    var(--color-primary) 0%,
+    var(--color-success) 40%,
+    #38bdf8 70%,
+    var(--color-primary) 100%
+  );
+  animation: avatarRingSpin 3.5s linear infinite;
+  z-index: 0;
+}
+
+.profile-avatar-wrap::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 13px;
   background: var(--surface-card);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  z-index: 1;
 }
 
 .profile-avatar-thumb {
-  width: 52px;
-  height: 52px;
+  position: relative;
+  z-index: 2;
+  width: 62px;
+  height: 62px;
   border-radius: var(--radius-md);
   object-fit: cover;
-  border: 2px solid var(--color-primary);
+  display: block;
+}
+
+/* Open to work badge on avatar */
+.profile-avatar-badge {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  z-index: 3;
+  width: 18px;
+  height: 18px;
+  background: var(--color-success);
+  border-radius: 50%;
+  border: 2px solid var(--surface-card);
+  box-shadow: 0 0 8px var(--color-success);
+  animation: pulseRippleGreen 2s ease-in-out infinite;
+}
+
+.profile-glance-details {
+  flex: 1;
+  min-width: 0;
 }
 
 .profile-glance-details h4 {
-  font-size: var(--text-sm);
+  font-size: var(--text-base);
+  font-weight: 800;
   color: var(--text-main);
   margin-bottom: 2px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .profile-glance-details p {
   font-size: var(--text-xs);
-  color: var(--text-dim);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.profile-glance-availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--color-success);
+  background: var(--color-success-glow);
+  border: 1px solid var(--border-success);
+  padding: 2px 7px;
+  border-radius: var(--radius-full);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.profile-glance-availability .avail-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-success);
+  box-shadow: 0 0 6px var(--color-success);
+  animation: pulseRipple 1.8s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes profileCardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes avatarRingSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulseRippleGreen {
+  0%, 100% { box-shadow: 0 0 6px var(--color-success); }
+  50%       { box-shadow: 0 0 14px var(--color-success); }
 }
 
 /* ============================================================
