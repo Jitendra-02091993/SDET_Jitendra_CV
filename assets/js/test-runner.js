@@ -69,8 +69,8 @@
       Executing Matrix...
     `;
 
-    if (suiteStats) suiteStats.textContent = 'Running 0/5 tests...';
-    if (runnerStatus) runnerStatus.textContent = 'Spawning chromium headless workers...';
+    if (suiteStats) suiteStats.textContent = 'Simulating sample tests...';
+    if (runnerStatus) runnerStatus.textContent = 'Simulating a sample test run...';
 
     // Reset items to pending state
     testList.innerHTML = testSpecs.map(test => `
@@ -113,15 +113,15 @@
       if (suiteStats) suiteStats.textContent = `Passed ${i + 1}/${testSpecs.length} tests`;
     }
 
-    if (suiteStats) suiteStats.textContent = '5/5 Passed (100%)';
-    if (runnerStatus) runnerStatus.textContent = 'Zero defects · All assertions verified in 0.82s';
+    if (suiteStats) suiteStats.textContent = 'Demo: 5 sample scenarios completed';
+    if (runnerStatus) runnerStatus.textContent = 'Demo complete. These results are simulated, not from CI.';
 
     runBtn.disabled = false;
     runBtn.innerHTML = `
       <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
         <path d="M8 5v14l11-7z"/>
       </svg>
-      Re-run Test Matrix
+      Replay Demo
     `;
     isExecuting = false;
   }
