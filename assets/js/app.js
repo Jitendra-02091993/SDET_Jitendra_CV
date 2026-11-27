@@ -143,7 +143,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const counterObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          const target = parseFloat(entry.target.getAttribute('data-target'));
+          const target = Number.parseFloat(entry.target.getAttribute('data-target'));
+          if (!Number.isFinite(target)) {
+            counterObserver.unobserve(entry.target);
+            return;
+          }
           const suffix = entry.target.getAttribute('data-suffix') || '';
           const isFloat = String(target).includes('.');
           let current = 0;
