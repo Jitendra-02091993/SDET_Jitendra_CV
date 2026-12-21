@@ -1,6 +1,6 @@
 /* ============================================================
    CODE ARCHITECTURE TABS & COPY — SNIPPETS.JS
-   Showcases real, production-ready SDET code artifacts
+   Illustrative SDET code patterns; not production client code
    ============================================================ */
 
 (function initCodeSnippets() {
@@ -77,7 +77,7 @@ test('verify payment event publication & schema idempotency', async ({ authentic
   });
 });`,
 
-    ai: `// scripts/ai-test-generator/rovo-playwright-synth.ts
+    ai: `// examples/llm-assisted-test-design.ts
 import { GoogleGenAI } from '@google/genai';
 import { extractOpenApiEndpoints } from './openapi-parser';
 
